@@ -6,6 +6,9 @@ Emotion recognition from text is a key problem in natural language processing wi
 
 The focus is on building an accurate and interpretable emotion classification model using a Support Vector Machine (SVM).
 
+## Live Demo
+
+[![Launch EmotiSense](https://img.shields.io/badge/Live_Demo-Launch_EmotiSense-7560AA?style=for-the-badge&logo=streamlit&logoColor=white)](https://emotisense-nlp.streamlit.app/)
 ---
 
 ## Problem Statement
